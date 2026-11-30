@@ -11,4 +11,4 @@ Outside of academics and programming, I’m pretty competitive in other parts of
 ### 📂 Featured Projects (Table of Contents)
 
 * **[Limra Medical Website](https://github.com/rubixhit/limra-medical-website)** — Designed and deployed a responsive, patient-focused website for Limra Medical ([Live Site](https://www.limramedical.com/)).
-* **[Project 2 Title](https://github.com/YOUR-USERNAME/project-2-repo)** — A command-line/hardware/data tool built to [accomplish X] featuring [key technical feature].
+* **[Masjid Al-Jameel Website](https://github.com/rubixhit/jameel-website)** — Built a community-centered web hub featuring mobile-first prayer schedules, event announcements, and donation workflows ([Live Site](https://masjidaljameel.org/)).

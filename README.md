@@ -10,5 +10,5 @@ Outside of academics and programming, I’m pretty competitive in other parts of
 
 ### 📂 Featured Projects (Table of Contents)
 
-* **[Project 1 Title](https://github.com/YOUR-USERNAME/project-1-repo)** — A web app that solves [X problem] using [Tech Stack], reducing [Y] by [Z%].
+* **[Limra Medical Website](https://github.com/YOUR-USERNAME/limra-medical-website)** — Designed and deployed a responsive, patient-focused website for Limra Medical ([Live Site](https://www.limramedical.com/)).
 * **[Project 2 Title](https://github.com/YOUR-USERNAME/project-2-repo)** — A command-line/hardware/data tool built to [accomplish X] featuring [key technical feature].
